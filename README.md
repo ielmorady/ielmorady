@@ -1,6 +1,6 @@
 # Hi, I'm Ikram 👋
 
-**Data Scientist | Machine Learning & AI** — engineering student in Modelling & Artificial Intelligence (INSA Toulouse / INP-ENSEEIHT), currently a work-study Data Scientist in credit risk at BNP Paribas Personal Finance.
+**Data Scientist | Machine Learning & AI** - engineering student in Modelling & Artificial Intelligence (INSA Toulouse / INP-ENSEEIHT), currently a work-study Data Scientist in credit risk at BNP Paribas Personal Finance.
 
 I enjoy taking a project from end to end: understanding the data, training the right model, then deploying and explaining it.
 
